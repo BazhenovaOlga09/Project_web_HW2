@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+            <div class="h">
+
+                <h1>Список дел</h1>
+            </div>
+            <div class="input-area">
+
+                <input type="text" class="input" id="taskInput" placeholder="Название новой задачи">
+                <button id="addButton" disabled>+</button>
+            </div>
+
+            <div class="filter-area">
+                <label>
+                    <input type="radio" name="filter" value="all" checked> Все
+                </label>
+                <label>
+                    <input type="radio" name="filter" value="completed"> Выполненные
+                </label>
+                <label>
+                    <input type="radio" name="filter" value="incomplete"> Невыполненные
+                </label>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <div id="taskCount">Осталось задач: 0</div>
+         <script src="script.js"></script>
+    </div>
+</body>
+</html>
